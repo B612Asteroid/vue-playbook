@@ -3,6 +3,13 @@ import { computed, ref } from "vue";
 import MemberFilterPanel from "./good/MemberFilterPanel.vue";
 import MemberListPanel from "./good/MemberListPanel.vue";
 import MemberDetailPanel from "./good/MemberDetailPanel.vue";
+import ExampleCard from "../../components/ExampleCard.vue";
+
+const goodPoints = [
+  "상위 컴포넌트가 상태와 흐름을 관리한다.",
+  "하위 컴포넌트는 입력과 출력이 명확한 표현 단위로 나뉘어 있다.",
+  "파일이 늘어난 것이 아니라 책임의 경계가 드러난 것이다.",
+];
 
 const searchKeyword = ref("");
 const statusFilter = ref("all");
@@ -74,13 +81,13 @@ const handleSelectMember = (memberId) => {
 
 <template>
   <section class="example">
-    <header class="example__header">
-      <h2>Good Case</h2>
-      <p>
-        상위 컴포넌트는 상태와 흐름을 관리하고, 하위 컴포넌트는 표현 책임을
-        분리한다.
-      </p>
-    </header>
+    <ExampleCard
+      label="Good Case"
+      title="상태와 표현의 책임 경계가 드러난 구조"
+      summary="좋은 분리는 재사용을 위한 쪼개기가 아니라, 현재 변경 비용을 줄이고 각 단위의 역할을 명확히 하는 분리다."
+      :points="goodPoints"
+      tone="good"
+    />
 
     <MemberFilterPanel
       :search-keyword="searchKeyword"
