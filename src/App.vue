@@ -12,7 +12,7 @@ import ChapterSidebar from "./components/ChapterSidebar.vue";
   </div>
 </template>
 
-<style scoped>
+<style>
 .app-layout {
   display: flex;
   min-height: 100vh;
@@ -22,5 +22,9 @@ import ChapterSidebar from "./components/ChapterSidebar.vue";
   flex: 1;
   padding: 32px;
   box-sizing: border-box;
+}
+
+li {
+  list-style: none;
 }
 </style>
