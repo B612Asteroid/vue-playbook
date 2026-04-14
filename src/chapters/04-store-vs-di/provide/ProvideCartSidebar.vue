@@ -8,10 +8,14 @@ if (!cart) {
   throw new Error("cartContext not provided");
 }
 
-// inject로 받은 객체 안에는 ref/computed가 그대로 들어있다.
-// 템플릿은 top-level ref만 자동 언래핑하기 때문에,
-// cart.items 같은 "중첩 ref"는 그대로 사용하면 예상과 다르게 동작할 수 있다.
-// 그래서 script에서 꺼내서 top-level로 올려 사용하는 것이 안전하다.
+// provide된 값은 ref/computed가 "그대로" 전달된다.
+// 하지만 Vue 템플릿의 자동 언래핑은 setup의 top-level 바인딩 기준으로 동작한다.
+//
+// 즉, cart.items처럼 객체 안에 들어있는 ref는
+// 항상 자동으로 값으로 풀린다고 보장할 수 없다.
+//
+// 그래서 아래처럼 script에서 꺼내서 사용하면,
+// 템플릿에서 일관된 방식으로 반응형 값을 다룰 수 있다
 const totalCount = cart.totalCount;
 const totalPrice = cart.totalPrice;
 </script>
