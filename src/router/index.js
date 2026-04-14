@@ -18,9 +18,9 @@ const routes = [
     component: () => import("../chapters/03-composable/index.vue"),
   },
   {
-    path: "/04-store-vs-di",
-    name: "04-store-vs-di",
-    component: () => import("../chapters/04-store-vs-di/index.vue"),
+    path: "/04-provide-store",
+    name: "04-provide-store",
+    component: () => import("../chapters/04-provide-store/index.vue"),
   },
   {
     path: "/05-async-state",
