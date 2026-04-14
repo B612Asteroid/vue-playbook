@@ -7,6 +7,9 @@ const cart = inject(cartContextKey);
 if (!cart) {
   throw new Error("cartContext not provided");
 }
+
+const items = cart.items;
+const removeItem = cart.removeItem;
 </script>
 
 <template>
@@ -14,10 +17,10 @@ if (!cart) {
     <h3>상품 목록</h3>
 
     <ul class="list">
-      <li v-for="{ id, name, price } in cart.items" :key="id" class="item">
-        <span>{{ name }}</span>
-        <span>{{ price?.toLocaleString() }}원</span>
-        <button type="button" @click="cart.removeItem(id)">삭제</button>
+      <li v-for="item in items" :key="item.id" class="item">
+        <span>{{ item.name }}</span>
+        <span>{{ item.price.toLocaleString() }}원</span>
+        <button type="button" @click="removeItem(item.id)">삭제</button>
       </li>
     </ul>
   </section>
