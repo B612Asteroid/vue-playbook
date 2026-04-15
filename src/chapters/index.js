@@ -4,5 +4,5 @@ export const chapters = [
   { order: 3, slug: "03-composable", title: "composable의 역할과 한계" },
   { order: 4, slug: "04-provide-vs-di", title: "provide / inject vs store" },
   { order: 5, slug: "05-async-state", title: "비동기 흐름과 상태 관리" },
-  { order: 6, slug: "06-libraries", title: "실무 라이브러리" },
+  { order: 6, slug: "06-real-world-libraries", title: "실무 라이브러리" },
 ];
