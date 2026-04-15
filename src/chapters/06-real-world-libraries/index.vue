@@ -8,6 +8,11 @@ const sections = [
     description:
       "TanStack Query가 왜 필요한지, composable만으로 어디까지 가능한지 비교한다.",
   },
+  {
+    path: "/06-real-world-libraries/02-form-validation",
+    title: "02. 폼 상태와 검증",
+    description: "폼은 단순 입력이 아니라 상태 흐름이라는 것을 다룬다",
+  },
 ];
 </script>
 

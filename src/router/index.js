@@ -32,6 +32,11 @@ const routes = [
     component: () =>
       import("../chapters/06-real-world-libraries/01-server-state/index.vue"),
   },
+  {
+    path: "/06-real-world-libraries/02-form-validation",
+    component: () =>
+      import("../chapters/06-real-world-libraries/02-form-validation/index.vue"),
+  },
 ];
 
 export const router = createRouter({
