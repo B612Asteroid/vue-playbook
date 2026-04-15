@@ -37,6 +37,26 @@ const routes = [
     component: () =>
       import("../chapters/06-real-world-libraries/02-form-validation/index.vue"),
   },
+  {
+    path: "/06-real-world-libraries/03-ui-utilities",
+    component: () =>
+      import("../chapters/06-real-world-libraries/03-ui-utilities/index.vue"),
+  },
+  {
+    path: "/06-real-world-libraries/03-ui-utilities/01-click-outside",
+    component: () =>
+      import("../chapters/06-real-world-libraries/03-ui-utilities/01-click-outside/index.vue"),
+  },
+  {
+    path: "/06-real-world-libraries/03-ui-utilities/02-debounce",
+    component: () =>
+      import("../chapters/06-real-world-libraries/03-ui-utilities/02-debounce/index.vue"),
+  },
+  {
+    path: "/06-real-world-libraries/03-ui-utilities/03-floating-position",
+    component: () =>
+      import("../chapters/06-real-world-libraries/03-ui-utilities/03-floating-position/index.vue"),
+  },
 ];
 
 export const router = createRouter({

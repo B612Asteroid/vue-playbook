@@ -13,6 +13,12 @@ const sections = [
     title: "02. 폼 상태와 검증",
     description: "폼은 단순 입력이 아니라 상태 흐름이라는 것을 다룬다",
   },
+  {
+    path: "/06-real-world-libraries/03-ui-utilities",
+    title: "03. UI 상호작용 보조 도구",
+    description:
+      "VueUse와 Floating UI가 브라우저 상호작용 비용을 어떻게 줄이는지 비교한다.",
+  },
 ];
 </script>
 
